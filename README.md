@@ -1,3 +1,4 @@
+![Stiker Bot WhatsApp](banner.png)
 # 🔊 STIKER SUARA BOT (WhatsApp, Baileys, Termux)
 
 Bot WhatsApp untuk mengubah video menjadi stiker. Untuk **stiker bersuara**, tersedia tiga cara: stiker bersuara asli WhatsApp (`!sv`), stiker animasi + VN (`!svvn`), atau video kotak bersuara (`!svv`).
