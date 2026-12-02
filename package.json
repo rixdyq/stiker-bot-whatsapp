@@ -1,0 +1,17 @@
+{
+  "name": "stiker-suara-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp pembuat stiker bersuara dari video (Baileys + FFmpeg, jalan di Termux)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "RIFQY",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "node-webpmux": "^3.1.7",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
